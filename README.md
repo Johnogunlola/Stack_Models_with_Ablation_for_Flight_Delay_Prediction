@@ -206,7 +206,9 @@ Change in test accuracy, baseline `ALL` minus ablated (positive = removing the b
 
 \* Means for these two rows are reproduced as printed in the manuscript. They do not equal the arithmetic mean of the three per-model values, so use the per-model columns as the primary evidence.
 
-![Ablation: change in F1 vs the full-feature baseline](images/fig3_ablation_delta_f1.png)
+
+<img width="827" height="345" alt="image" src="https://github.com/user-attachments/assets/8bca9b1e-d29c-4c4d-8f12-5d87de676729" />
+
 *Δ F1 against the `ALL` baseline on the test set. Removing the percentage-bin block causes the largest and most consistent drop.*
 
 ### Explainability (SHAP)
