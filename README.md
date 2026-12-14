@@ -1,5 +1,4 @@
 # Stack_Models_with_Ablation_for_Flight_Delay_Prediction
-Temporally Validated and Explainable Machine Learning for Flight Delay Prediction in Air Traffic Management
 
 ![Python](https://img.shields.io/badge/python-3.x-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-LogReg%20%7C%20RF%20%7C%20MLP%20%7C%20Stacking-orange)
@@ -10,8 +9,7 @@ Temporally Validated and Explainable Machine Learning for Flight Delay Predictio
 
 > An ensemble-based machine learning framework that classifies UK domestic flight delays from monthly Civil Aviation Authority (CAA) punctuality data (2019–2024) under strict time-aware validation (train 2019–2022, validate 2023, test 2024). It covers a binary task (delay > 15 min) and a four-class severity task, runs a feature-block ablation study, and uses SHAP to explain the models. Logistic Regression reaches ROC-AUC 0.995 on the binary task; an MLP reaches 94.3% accuracy and macro-F1 0.863 on severity.
 
-**Manuscript:** *Temporally Validated and Explainable Machine Learning for Flight Delay Prediction in Air Traffic Management* — Ogunlola, Ojo, Akande, Ndifreke and Adesola, Research and Doctoral College, University of Greater Manchester, UK.
-
+*Temporally Validated and Explainable Machine Learning for Flight Delay Prediction in Air Traffic Management* — by John
 ---
 
 ## Table of Contents
@@ -51,9 +49,6 @@ Temporally Validated and Explainable Machine Learning for Flight Delay Predictio
 **Who it is for.** Researchers benchmarking delay models under temporal validation, and ATM practitioners who need an interpretable, drift-aware baseline.
 
 **Tech stack.** Python, pandas, NumPy, scikit-learn, SHAP, Matplotlib, Seaborn, ReportLab (PDF report). XGBoost, LightGBM and CatBoost are optional extras in the notebook.
-
-![UK flights per year 2019–2024](images/fig1_total_flights_per_year.png)
-*Total UK flights per year (2019–2024). Volumes fall sharply in 2020–2021 and recover through 2024, which is why temporal validation matters.*
 
 ---
 
