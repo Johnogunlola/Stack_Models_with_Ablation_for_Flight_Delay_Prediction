@@ -246,27 +246,6 @@ The study delivers a reproducible, temporally validated baseline for UK flight-d
 
 ---
 
-
-| Topic | Manuscript | Notebook |
-|---|---|---|
-| Hyperparameter tuning | Tuned within rolling CV | Fixed hyperparameters (listed above); the grid-search hook is unused (`param_grid=None`) |
-| CV folds | Yearly expanding folds (e.g. train 2019 → test 2020) | Six expanding folds over equal-sized month blocks of 2019–2023 |
-| CV confidence interval | 95% CI | mean ± 1.96·SE over six folds; a t-based interval would be wider |
-| Stacking base learners | LogReg, RF, MLP probabilities from rolling-CV out-of-fold predictions | RF plus any installed XGBoost/LightGBM/CatBoost, with scikit-learn's internal (not time-aware) CV |
-| Models | LogReg, RF, MLP, stack | Also trains XGBoost, LightGBM and CatBoost when installed |
-| Percentage bins | Nine bins | Every column whose name contains `percent`, which may be broader than nine |
-| Lags and rolling windows | Calendar-month lags | Lags are by observed row, so a skipped month shifts the lag |
-
-**Known code caveats.**
-
-- The ROC/PR plotting helper receives the tree-model feature matrix for every model, including those trained on scaled inputs, so the AUC values printed in the saved ROC/PR figure may not match the tabulated scores. Treat `binary_test_scores*.csv` as the reference.
-- When LightGBM is installed, its test scoring and confusion matrices use the scaled matrix although it was trained on the unscaled one.
-- The partial-dependence plot uses the first four feature names, not the top four by importance.
-
-**Outputs.** The notebook writes tables to `artifacts/` and figures to `figs/` (including `figs/ablation_shap/`). The figures and numbers in this README come from the manuscript, so re-running may give slightly different values if library versions or the data file differ.
-
----
-
 ## Getting Started
 
 ```bash
