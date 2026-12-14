@@ -192,7 +192,8 @@ The MLP has the best accuracy and macro-F1. Random Forest has the highest macro-
 
 Most 2024 test scores fall inside or close to their CV intervals. The exception is Logistic Regression's binary test accuracy (0.9609), which sits just below its CV lower bound (0.9644), a modest temporal degradation for the linear model.
 
-![Rolling CV scores, binary task](images/fig2_rolling_cv_binary.png)
+<img width="826" height="496" alt="image" src="https://github.com/user-attachments/assets/44963e62-df9b-4b41-b8e1-652c04ff7974" />
+
 *Rolling-CV score distributions (accuracy, F1, ROC-AUC) for the binary task.*
 
 ### Ablation: which feature blocks matter?
@@ -215,10 +216,8 @@ Change in test accuracy, baseline `ALL` minus ablated (positive = removing the b
 
 ### Explainability (SHAP)
 
-The manuscript reports **"Flights Cancelled Percent"** as the most influential feature, followed by short and medium delay-band variables (16–30 min). In the class-wise severity plot below, the largest contributions come from the early-arrival and late-band percentage columns.
+**"Flights Cancelled Percent"** is the most influential feature, followed by short and medium delay-band variables (16–30 min). 
 
-![SHAP mean absolute importance](images/fig4_shap_bar_severity.png)
-*Mean |SHAP| feature importance across severity classes (short, medium and long delay).*
 
 ### Descriptive findings
 
